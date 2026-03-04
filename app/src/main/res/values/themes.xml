@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SmartNotes" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Default colors are defined in Compose theme; these are kept minimal -->
+        <item name="colorPrimary">@color/purple40</item>
+        <item name="colorSecondary">@color/purpleGrey40</item>
+        <item name="colorTertiary">@color/pink40</item>
+    </style>
+</resources>
